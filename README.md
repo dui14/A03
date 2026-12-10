@@ -195,9 +195,8 @@ Things the spec doesn't cover, so I had to pick:
 
 | Situation | What happens |
 |---|---|
-| The JSON file itself is broken (not an array, not closed, junk after `]`) | exits with code 1. On stdout, lines already printed stay there. With `-o`, the old output file is kept |
-| One element bigger than 8MB | treated as a broken file |
-| Task 1 outputs | each file is replaced safely, but the 3 files aren't swapped as one group |
+| The whole JSON file is broken (not an array, missing the closing `]`, extra text after it) | The program can't go order by order anymore, so it stops with exit code 1. When printing to the screen, results before the broken part are already printed. With `-o`, the old output file is left untouched. |
+| A single order bigger than 8MB | Treated the same as a broken file. Real orders are nowhere near that size, the limit is only there so a broken file can't make the program load everything into memory. |
 
 ## How I checked the results
 
