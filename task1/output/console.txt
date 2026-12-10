@@ -1,0 +1,7 @@
+created  D:\AppDev\code\A03\A03_submission\task1\output\clean.csv
+created  D:\AppDev\code\A03\A03_submission\task1\output\excluded.csv
+created  D:\AppDev\code\A03\A03_submission\task1\output\summary.json
+data rows          : 50 (valid 20 + excluded 30)
+revenue (VND)      : 10018900
+sum by customer    : 10018900 (matches: True)
+top customer       : C02 = 2480000

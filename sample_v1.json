@@ -1,0 +1,17 @@
+[
+  {
+    "subtotal": 0,
+    "shipping": 30000,
+    "id": "S1"
+  },
+  {
+    "subtotal": 1,
+    "shipping": 30000,
+    "id": "S2"
+  },
+  {
+    "subtotal": 459999,
+    "shipping": 30000,
+    "id": "S3"
+  }
+]

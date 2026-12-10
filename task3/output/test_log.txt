@@ -1,0 +1,19 @@
+test_reads_sample_v2 (test_checkout_v2.CommandLineTest.test_reads_sample_v2) ... ok
+test_new_rules (test_checkout_v2.EligibleRulesTest.test_new_rules) ... ok
+test_total_is_never_negative (test_checkout_v2.EligibleRulesTest.test_total_is_never_negative) ... ok
+test_eligible_cannot_exceed_subtotal (test_checkout_v2.EligibleValidationTest.test_eligible_cannot_exceed_subtotal) ... ok
+test_eligible_equal_to_subtotal_or_zero_is_valid (test_checkout_v2.EligibleValidationTest.test_eligible_equal_to_subtotal_or_zero_is_valid) ... ok
+test_eligible_is_required (test_checkout_v2.EligibleValidationTest.test_eligible_is_required) ... ok
+test_eligible_must_be_a_plain_integer (test_checkout_v2.EligibleValidationTest.test_eligible_must_be_a_plain_integer) ... ok
+test_invalid_subtotal_is_rejected_even_with_valid_eligible (test_checkout_v2.EligibleValidationTest.test_invalid_subtotal_is_rejected_even_with_valid_eligible) ... ok
+test_v1_input_without_eligible_is_rejected (test_checkout_v2.EligibleValidationTest.test_v1_input_without_eligible_is_rejected) ... ok
+test_all_v1_boundary_cases_with_eligible_equal_subtotal (test_checkout_v2.RegressionAgainstV1Test.test_all_v1_boundary_cases_with_eligible_equal_subtotal) ... ok
+test_random_cases_with_eligible_equal_subtotal (test_checkout_v2.RegressionAgainstV1Test.test_random_cases_with_eligible_equal_subtotal) ... ok
+test_sample_v2_output_equals_sample_v1_output (test_checkout_v2.RegressionAgainstV1Test.test_sample_v2_output_equals_sample_v1_output) ... ok
+test_v1_validation_rules_still_apply (test_checkout_v2.RegressionAgainstV1Test.test_v1_validation_rules_still_apply) ... ok
+test_every_simulated_order_matches_the_spec (test_checkout_v2.SimulatedDataTest.test_every_simulated_order_matches_the_spec) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.448s
+
+OK

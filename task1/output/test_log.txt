@@ -1,0 +1,27 @@
+test_each_reason (test_clean_orders.ClassifyOrderTest.test_each_reason) ... ok
+test_non_integer_amount_counts_as_missing (test_clean_orders.ClassifyOrderTest.test_non_integer_amount_counts_as_missing) ... ok
+test_reason_priority (test_clean_orders.ClassifyOrderTest.test_reason_priority) ... ok
+test_status_and_currency_are_matched_exactly (test_clean_orders.ClassifyOrderTest.test_status_and_currency_are_matched_exactly) ... ok
+test_usd_is_converted_with_integer_math (test_clean_orders.ClassifyOrderTest.test_usd_is_converted_with_integer_math) ... ok
+test_valid_vnd (test_clean_orders.ClassifyOrderTest.test_valid_vnd) ... ok
+test_zero_amount_is_valid (test_clean_orders.ClassifyOrderTest.test_zero_amount_is_valid) ... ok
+test_columns_are_found_by_name (test_clean_orders.CleanOrdersTest.test_columns_are_found_by_name) ... ok
+test_copy_of_an_excluded_row_is_still_duplicate (test_clean_orders.CleanOrdersTest.test_copy_of_an_excluded_row_is_still_duplicate) ... ok
+test_crlf_line_endings (test_clean_orders.CleanOrdersTest.test_crlf_line_endings) ... ok
+test_customer_with_only_zero_revenue_is_listed (test_clean_orders.CleanOrdersTest.test_customer_with_only_zero_revenue_is_listed) ... ok
+test_first_duplicate_is_kept_in_file_order (test_clean_orders.CleanOrdersTest.test_first_duplicate_is_kept_in_file_order) ... ok
+test_missing_column_is_rejected (test_clean_orders.CleanOrdersTest.test_missing_column_is_rejected) ... ok
+test_quoted_comma_does_not_shift_columns (test_clean_orders.CleanOrdersTest.test_quoted_comma_does_not_shift_columns) ... ok
+test_row_number_counts_physical_lines (test_clean_orders.CleanOrdersTest.test_row_number_counts_physical_lines) ... ok
+test_short_row_is_rejected (test_clean_orders.CleanOrdersTest.test_short_row_is_rejected) ... ok
+test_every_row_is_accounted_for (test_clean_orders.RealOrdersFileTest.test_every_row_is_accounted_for) ... ok
+test_expected_totals (test_clean_orders.RealOrdersFileTest.test_expected_totals) ... ok
+test_failed_run_keeps_previous_outputs (test_clean_orders.RealOrdersFileTest.test_failed_run_keeps_previous_outputs) ... ok
+test_rerun_replaces_files_instead_of_appending (test_clean_orders.RealOrdersFileTest.test_rerun_replaces_files_instead_of_appending) ... ok
+test_trap_rows (test_clean_orders.RealOrdersFileTest.test_trap_rows) ... ok
+test_utf8_bom_is_removed (test_clean_orders.RealOrdersFileTest.test_utf8_bom_is_removed) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.082s
+
+OK

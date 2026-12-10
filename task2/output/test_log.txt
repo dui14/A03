@@ -1,0 +1,27 @@
+test_boundaries (test_checkout.CalculatePaymentTest.test_boundaries) ... ok
+test_failed_run_does_not_touch_output_file (test_checkout.CommandLineTest.test_failed_run_does_not_touch_output_file) ... ok
+test_missing_file (test_checkout.CommandLineTest.test_missing_file) ... ok
+test_reads_file (test_checkout.CommandLineTest.test_reads_file) ... ok
+test_reads_stdin_same_as_file (test_checkout.CommandLineTest.test_reads_stdin_same_as_file) ... ok
+test_utf8_bom_file (test_checkout.CommandLineTest.test_utf8_bom_file) ... ok
+test_writes_output_file (test_checkout.CommandLineTest.test_writes_output_file) ... ok
+test_every_simulated_order_matches_the_spec (test_checkout.SimulatedDataTest.test_every_simulated_order_matches_the_spec) ... ok
+test_bad_documents_are_rejected (test_checkout.StreamTest.test_bad_documents_are_rejected) ... ok
+test_elements_split_across_read_chunks (test_checkout.StreamTest.test_elements_split_across_read_chunks) ... ok
+test_empty_array (test_checkout.StreamTest.test_empty_array) ... ok
+test_invalid_element_does_not_stop_the_array (test_checkout.StreamTest.test_invalid_element_does_not_stop_the_array) ... ok
+test_large_input_matches_one_shot_parsing (test_checkout.StreamTest.test_large_input_matches_one_shot_parsing) ... ok
+test_sample_v1 (test_checkout.StreamTest.test_sample_v1) ... ok
+test_utf8_text_in_id_is_kept (test_checkout.StreamTest.test_utf8_text_in_id_is_kept) ... ok
+test_bad_id_is_echoed_back (test_checkout.ValidationTest.test_bad_id_is_echoed_back) ... ok
+test_element_without_usable_id (test_checkout.ValidationTest.test_element_without_usable_id) ... ok
+test_extra_fields_are_ignored (test_checkout.ValidationTest.test_extra_fields_are_ignored) ... ok
+test_field_names_are_case_sensitive (test_checkout.ValidationTest.test_field_names_are_case_sensitive) ... ok
+test_invalid_amounts (test_checkout.ValidationTest.test_invalid_amounts) ... ok
+test_missing_fields (test_checkout.ValidationTest.test_missing_fields) ... ok
+test_valid_element (test_checkout.ValidationTest.test_valid_element) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.322s
+
+OK

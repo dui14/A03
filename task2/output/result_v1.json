@@ -1,0 +1,5 @@
+[
+{"id":"S1","automatic_discount":0,"voucher_discount":0,"shipping":30000,"total":30000},
+{"id":"S2","automatic_discount":0,"voucher_discount":0,"shipping":30000,"total":30001},
+{"id":"S3","automatic_discount":0,"voucher_discount":0,"shipping":30000,"total":489999}
+]
